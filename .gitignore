@@ -1,0 +1,15 @@
+vendor-ref/
+*.glb
+__pycache__/
+.venv/
+.env
+*.key
+scratch/
+configs/system_*.txt
+configs/task_prompts.json
+configs/ref/
+results/engine/*/runs.jsonl.tmp
+logs/
+PLAN.md
+results/agent_smoke/
+configs/task_prompts_ext.json

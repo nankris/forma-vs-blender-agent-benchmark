@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib
+trimesh==5.2.2
+tiktoken

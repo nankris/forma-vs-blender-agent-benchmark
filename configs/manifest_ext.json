@@ -1,0 +1,25 @@
+{
+ "forma_commit": "bbd102391bb58932fdbcc3a5865486ccb5245487",
+ "sha256": {
+  "system_bpy": "d470201e6087f1f9a0fa0520091251c7cf93006378b5db3e9b1c030572e06d64",
+  "system_pipe": "07f19c2f53fb3f8868f7e630549b43caa8bf91eb8afc658f8b5c304f7b2d405e",
+  "task_prompts": "979e19f3eab0bdb37bd2d6d7d4ba49baec5e5e1368e323afc5e713cfd331cce6"
+ },
+ "spec_chars": 1433,
+ "spec_contains_full_canonical_script": {
+  "l_bracket": false,
+  "slotted_block": false,
+  "stepped_shaft": false,
+  "table_frame": false,
+  "arched_bridge": false,
+  "chess_pawn": false
+ },
+ "spec_call_overlap_with_canonical": {
+  "l_bracket": [],
+  "slotted_block": [],
+  "stepped_shaft": [],
+  "table_frame": [],
+  "arched_bridge": [],
+  "chess_pawn": []
+ }
+}

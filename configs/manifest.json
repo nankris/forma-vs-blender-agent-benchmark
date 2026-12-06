@@ -1,0 +1,25 @@
+{
+ "forma_commit": "bbd102391bb58932fdbcc3a5865486ccb5245487",
+ "sha256": {
+  "system_bpy": "d470201e6087f1f9a0fa0520091251c7cf93006378b5db3e9b1c030572e06d64",
+  "system_pipe": "07f19c2f53fb3f8868f7e630549b43caa8bf91eb8afc658f8b5c304f7b2d405e",
+  "task_prompts": "ec53f25de4db31b14d012d967e375fe19b27626f65062b6d6b8aa22d71d18e69"
+ },
+ "spec_chars": 1433,
+ "spec_contains_full_canonical_script": {
+  "flange_plate": false,
+  "pipe_tee": false,
+  "beveled_enclosure": false,
+  "hex_nut": false,
+  "subdiv_mug": false,
+  "pedestal_bowl": false
+ },
+ "spec_call_overlap_with_canonical": {
+  "flange_plate": [],
+  "pipe_tee": [],
+  "beveled_enclosure": [],
+  "hex_nut": [],
+  "subdiv_mug": [],
+  "pedestal_bowl": []
+ }
+}

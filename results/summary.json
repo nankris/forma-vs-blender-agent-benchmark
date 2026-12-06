@@ -1,0 +1,559 @@
+{
+ "engine": {
+  "label": "ac_lpm_on",
+  "env_before": {
+   "time_iso": "2026-12-03T19:48:00+0530",
+   "on_ac": true,
+   "battery_line": "-InternalBattery-0 (id=6881379)\t100%; finishing charge; 0:00 remaining present: true",
+   "low_power_mode": 1,
+   "therm": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+   "macos": "15.4.1",
+   "cpu": "Apple M2",
+   "blender": [
+    "Blender 5.0.1",
+    "\tbuild date: 2025-12-16"
+   ],
+   "forma": "forma 0.4.2",
+   "forma_commit": "bbd102391bb58932fdbcc3a5865486ccb5245487",
+   "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+   "python": "3.12.13"
+  },
+  "env_after": {
+   "time_iso": "2026-12-03T19:51:00+0530",
+   "on_ac": true,
+   "battery_line": "-InternalBattery-0 (id=6881379)\t100%; charged; 0:00 remaining present: true",
+   "low_power_mode": 1,
+   "therm": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+   "macos": "15.4.1",
+   "cpu": "Apple M2",
+   "blender": [
+    "Blender 5.0.1",
+    "\tbuild date: 2025-12-16"
+   ],
+   "forma": "forma 0.4.2",
+   "forma_commit": "bbd102391bb58932fdbcc3a5865486ccb5245487",
+   "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+   "python": "3.12.13"
+  },
+  "primary_conditions_met": false,
+  "failed_runs_excluded": 0,
+  "per_task_time": {
+   "flange_plate": {
+    "forma_ms": [
+     18.936010485049337,
+     19.20762547524646,
+     19.58559371996671
+    ],
+    "blender_ms": [
+     857.8363855485804,
+     863.3516250411049,
+     866.224843513919
+    ],
+    "n_forma": 20,
+    "n_blender": 20,
+    "ratio": 44.94837876518034
+   },
+   "pipe_tee": {
+    "forma_ms": [
+     14.455031225224957,
+     14.763562474399805,
+     15.017270430689678
+    ],
+    "blender_ms": [
+     847.5174897757825,
+     855.7426045299508,
+     869.983688055072
+    ],
+    "n_forma": 20,
+    "n_blender": 20,
+    "ratio": 57.96315123899254
+   },
+   "beveled_enclosure": {
+    "forma_ms": [
+     5.894666945096105,
+     6.289541546721011,
+     6.732375069987029
+    ],
+    "blender_ms": [
+     840.8174684736878,
+     845.7716455450282,
+     854.0199059643783
+    ],
+    "n_forma": 20,
+    "n_blender": 20,
+    "ratio": 134.47270190717836
+   },
+   "hex_nut": {
+    "forma_ms": [
+     7.1482502680737525,
+     7.497479033190757,
+     7.983072457136586
+    ],
+    "blender_ms": [
+     841.4844585058745,
+     854.5190625591204,
+     860.4912392620463
+    ],
+    "n_forma": 20,
+    "n_blender": 20,
+    "ratio": 113.97418502622426
+   },
+   "subdiv_mug": {
+    "forma_ms": [
+     44.083760236389935,
+     45.08722951868549,
+     45.7954682642594
+    ],
+    "blender_ms": [
+     847.962812287733,
+     851.9881044630893,
+     860.9780624392442
+    ],
+    "n_forma": 20,
+    "n_blender": 20,
+    "ratio": 18.896439492029558
+   },
+   "pedestal_bowl": {
+    "forma_ms": [
+     7.7187079878058285,
+     8.22987494757399,
+     8.705020765773952
+    ],
+    "blender_ms": [
+     841.100948251551,
+     850.8214789908379,
+     861.9894059957005
+    ],
+    "n_forma": 20,
+    "n_blender": 20,
+    "ratio": 103.38206648469718
+   }
+  },
+  "E1": {
+   "claim": "E1",
+   "claimed": 77.0,
+   "holds_threshold": 38.5,
+   "estimate": 80.67260886184485,
+   "ci95": [
+    31.922409128604947,
+    124.22344346670131
+   ],
+   "verdict": "holds",
+   "inconclusive": false
+  },
+  "E2": {
+   "claim": "E2",
+   "claimed": 16.0,
+   "holds_threshold": 8.0,
+   "estimate": 63.82633742156927,
+   "ci95": [
+    45.05693152224419,
+    74.30107655502393
+   ],
+   "verdict": "holds",
+   "inconclusive": false
+  },
+  "E2_detail": {
+   "per_task_mib": {
+    "flange_plate": {
+     "forma_mib": 4.421875,
+     "blender_mib": 214.484375
+    },
+    "pipe_tee": {
+     "forma_mib": 3.703125,
+     "blender_mib": 213.4375
+    },
+    "beveled_enclosure": {
+     "forma_mib": 2.75,
+     "blender_mib": 212.8125
+    },
+    "hex_nut": {
+     "forma_mib": 3.015625,
+     "blender_mib": 211.140625
+    },
+    "subdiv_mug": {
+     "forma_mib": 5.109375,
+     "blender_mib": 212.59375
+    },
+    "pedestal_bowl": {
+     "forma_mib": 2.96875,
+     "blender_mib": 211.421875
+    }
+   },
+   "empty_blender_mib": 182.265625,
+   "empty_forma_mib": 2.296875,
+   "ratio_empty_script": 79.35374149659864,
+   "peak_footprint_mib_median": {
+    "forma:task": 2.157073974609375,
+    "blender:task": 112.0809326171875,
+    "blender:empty": 91.471435546875,
+    "forma:empty": 1.172607421875
+   }
+  },
+  "E3": {
+   "claim": "E3",
+   "claimed": 530.0,
+   "holds_threshold": 265.0,
+   "estimate": 426.43609943840084,
+   "ci95": null,
+   "verdict": "holds",
+   "inconclusive": false
+  },
+  "E3_detail": {
+   "forma_binary_bytes": 2037040,
+   "blender_app_du_kb": 848308,
+   "blender_app_apparent_bytes": 853759971,
+   "blender_app_apparent_over_forma": 419.11792159211404
+  },
+  "process_tree": {
+   "blender_pass": {
+    "max_descendants_seen": 0
+   },
+   "forma_flange": {
+    "max_descendants_seen": 0
+   }
+  },
+  "output_quality": {
+   "passed": 12,
+   "total": 12
+  }
+ },
+ "agent": {
+  "n_episodes_logged": 72,
+  "n_ok": 72,
+  "n_primary": 72,
+  "n_fallback_appendix": 0,
+  "n_infra_fail": 0,
+  "claims": {
+   "pooled": {
+    "A2": {
+     "claim": "A2",
+     "claimed": 16.4,
+     "holds_threshold": 8.2,
+     "estimate": -2.777777777777779,
+     "ci95": [
+      -8.333333333333337,
+      0.0
+     ],
+     "verdict": "fails",
+     "inconclusive": true,
+     "forma_rate": 0.9722222222222222,
+     "bpy_rate": 1.0,
+     "forma_wilson95": [
+      0.8582996626496918,
+      0.9950797197044302
+     ],
+     "bpy_wilson95": [
+      0.9035781695514236,
+      1.0
+     ],
+     "n_forma": 36,
+     "n_bpy": 36
+    },
+    "A3": {
+     "claim": "A3",
+     "claimed": 12.0,
+     "holds_threshold": 6.0,
+     "estimate": -5.555555555555558,
+     "ci95": [
+      -27.77777777777778,
+      16.666666666666664
+     ],
+     "verdict": "fails",
+     "inconclusive": true,
+     "forma_rate": 0.75,
+     "bpy_rate": 0.8055555555555556,
+     "forma_wilson95": [
+      0.5892923231679658,
+      0.862496761607746
+     ],
+     "bpy_wilson95": [
+      0.6497163793648479,
+      0.9024702798054665
+     ],
+     "n_forma": 36,
+     "n_bpy": 36
+    },
+    "A1_M1": {
+     "claim": "A1",
+     "claimed": 3.49,
+     "holds_threshold": 1.745,
+     "estimate": 7.809870450339297,
+     "ci95": [
+      6.212791440434366,
+      10.041825095057034
+     ],
+     "verdict": "holds",
+     "inconclusive": false
+    },
+    "A1_M2_robustness": {
+     "ratio": 2.370503038806025,
+     "ci95": [
+      1.7000228300367184,
+      3.1746337893068985
+     ]
+    },
+    "A1_per_task_ratio_M1": {
+     "flange_plate": 7.083138173302108,
+     "pipe_tee": 7.339298004129388,
+     "beveled_enclosure": 12.277551020408163,
+     "hex_nut": 12.712962962962964,
+     "subdiv_mug": 5.241948802642444,
+     "pedestal_bowl": 8.955242966751918
+    },
+    "A1_mean_of_task_ratios": 8.93502365503283,
+    "A1_max_task_ratio": 12.712962962962964,
+    "A1_both_passed_tasks_M1": {
+     "tasks": [
+      "flange_plate",
+      "pipe_tee",
+      "beveled_enclosure",
+      "hex_nut",
+      "pedestal_bowl"
+     ],
+     "ratio": 8.904275910610593
+    },
+    "secondary_any_of_3_turn1_cells": {
+     "forma": [
+      11,
+      12
+     ],
+     "bpy": [
+      11,
+      12
+     ]
+    },
+    "secondary_single_mesh_final_pass": {
+     "forma": 0.9722222222222222,
+     "bpy": 1.0
+    },
+    "mean_turns": {
+     "forma": 1.3055555555555556,
+     "bpy": 1.25
+    }
+   },
+   "haiku": {
+    "A2": {
+     "claim": "A2",
+     "claimed": 16.4,
+     "holds_threshold": 8.2,
+     "estimate": -5.555555555555558,
+     "ci95": [
+      -16.666666666666664,
+      0.0
+     ],
+     "verdict": "fails",
+     "inconclusive": true,
+     "forma_rate": 0.9444444444444444,
+     "bpy_rate": 1.0,
+     "forma_wilson95": [
+      0.7424220019799247,
+      0.9901250641690756
+     ],
+     "bpy_wilson95": [
+      0.8241154494176252,
+      1.0000000000000002
+     ],
+     "n_forma": 18,
+     "n_bpy": 18
+    },
+    "A3": {
+     "claim": "A3",
+     "claimed": 12.0,
+     "holds_threshold": 6.0,
+     "estimate": -11.111111111111116,
+     "ci95": [
+      -44.44444444444444,
+      22.22222222222222
+     ],
+     "verdict": "fails",
+     "inconclusive": true,
+     "forma_rate": 0.6666666666666666,
+     "bpy_rate": 0.7777777777777778,
+     "forma_wilson95": [
+      0.4374906934425036,
+      0.8372144563633714
+     ],
+     "bpy_wilson95": [
+      0.547849735476945,
+      0.9099921808661801
+     ],
+     "n_forma": 18,
+     "n_bpy": 18
+    },
+    "A1_M1": {
+     "claim": "A1",
+     "claimed": 3.49,
+     "holds_threshold": 1.745,
+     "estimate": 6.755096181452771,
+     "ci95": [
+      4.0258030542390735,
+      11.981584582441114
+     ],
+     "verdict": "holds",
+     "inconclusive": false
+    },
+    "A1_M2_robustness": {
+     "ratio": 5.1423166357939545,
+     "ci95": [
+      3.5137459283387624,
+      7.5352591333899746
+     ]
+    },
+    "A1_per_task_ratio_M1": {
+     "flange_plate": 5.790816326530612,
+     "pipe_tee": 2.8336909871244633,
+     "beveled_enclosure": 12.889328063241107,
+     "hex_nut": 13.131086142322097,
+     "subdiv_mug": 3.8953817153628654,
+     "pedestal_bowl": 13.35121107266436
+    },
+    "A1_mean_of_task_ratios": 8.64858571787425,
+    "A1_max_task_ratio": 13.35121107266436,
+    "A1_both_passed_tasks_M1": {
+     "tasks": [
+      "flange_plate",
+      "pipe_tee",
+      "beveled_enclosure",
+      "hex_nut",
+      "pedestal_bowl"
+     ],
+     "ratio": 8.00784475639967
+    },
+    "secondary_any_of_3_turn1_cells": {
+     "forma": [
+      5,
+      6
+     ],
+     "bpy": [
+      6,
+      6
+     ]
+    },
+    "secondary_single_mesh_final_pass": {
+     "forma": 0.9444444444444444,
+     "bpy": 1.0
+    },
+    "mean_turns": {
+     "forma": 1.4444444444444444,
+     "bpy": 1.3333333333333333
+    }
+   },
+   "neon": {
+    "A2": {
+     "claim": "A2",
+     "claimed": 16.4,
+     "holds_threshold": 8.2,
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "verdict": "fails",
+     "inconclusive": true,
+     "forma_rate": 1.0,
+     "bpy_rate": 1.0,
+     "forma_wilson95": [
+      0.8241154494176252,
+      1.0000000000000002
+     ],
+     "bpy_wilson95": [
+      0.8241154494176252,
+      1.0000000000000002
+     ],
+     "n_forma": 18,
+     "n_bpy": 18
+    },
+    "A3": {
+     "claim": "A3",
+     "claimed": 12.0,
+     "holds_threshold": 6.0,
+     "estimate": 0.0,
+     "ci95": [
+      -16.666666666666664,
+      16.666666666666664
+     ],
+     "verdict": "fails",
+     "inconclusive": true,
+     "forma_rate": 0.8333333333333334,
+     "bpy_rate": 0.8333333333333334,
+     "forma_wilson95": [
+      0.6077750036164077,
+      0.9416352959953425
+     ],
+     "bpy_wilson95": [
+      0.6077750036164077,
+      0.9416352959953425
+     ],
+     "n_forma": 18,
+     "n_bpy": 18
+    },
+    "A1_M1": {
+     "claim": "A1",
+     "claimed": 3.49,
+     "holds_threshold": 1.745,
+     "estimate": 8.604716572912158,
+     "ci95": [
+      7.0826032540675845,
+      12.810668998688238
+     ],
+     "verdict": "holds",
+     "inconclusive": false
+    },
+    "A1_M2_robustness": {
+     "ratio": 2.138554137396524,
+     "ci95": [
+      1.440115420334952,
+      3.0305247734112464
+     ]
+    },
+    "A1_per_task_ratio_M1": {
+     "flange_plate": 8.17965367965368,
+     "pipe_tee": 15.399232245681382,
+     "beveled_enclosure": 11.624472573839663,
+     "hex_nut": 12.304029304029305,
+     "subdiv_mug": 6.291697281410728,
+     "pedestal_bowl": 7.518099547511312
+    },
+    "A1_mean_of_task_ratios": 10.219530772021011,
+    "A1_max_task_ratio": 15.399232245681382,
+    "A1_both_passed_tasks_M1": {
+     "tasks": [
+      "flange_plate",
+      "pipe_tee",
+      "beveled_enclosure",
+      "hex_nut",
+      "subdiv_mug",
+      "pedestal_bowl"
+     ],
+     "ratio": 8.604716572912158
+    },
+    "secondary_any_of_3_turn1_cells": {
+     "forma": [
+      6,
+      6
+     ],
+     "bpy": [
+      5,
+      6
+     ]
+    },
+    "secondary_single_mesh_final_pass": {
+     "forma": 1.0,
+     "bpy": 1.0
+    },
+    "mean_turns": {
+     "forma": 1.1666666666666667,
+     "bpy": 1.1666666666666667
+    }
+   }
+  },
+  "agy_tool_use_episodes": 11,
+  "agy_sensitivity_without_tool_use": {
+   "A3_gap_pp": 0.0,
+   "n": 25
+  },
+  "fallback_appendix_episode_keys": [],
+  "infra_failures": []
+ }
+}
